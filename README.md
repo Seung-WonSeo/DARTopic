@@ -6,9 +6,9 @@ This repository contains the implementation of Domain-Adapted Neural Topic Model
 
 ## Datasets
 
-- **BioASQ**
-- **PubMed**
-- **FOMC**
+- **BioASQ** (Biomedical)
+- **PubMed** (Biomedical)
+- **FOMC** (Finance)
 
 ## Evaluation Metrics
 
