@@ -20,11 +20,10 @@ This repository contains the implementation of Domain-Adapted Neural Topic Model
 
 ## Baselines
 
-- **FASTopic**
-- **BERTopic**
-- **ZeroshotTM**
-- **ECRTM**
-- **ETM** (Embedding Topic Model)
-- **CombinedTM**
-- **GINopic**
-
+- **FASTopic** (Neurips 2024)
+- **BERTopic** (arxiv 2022)
+- **ZeroshotTM** (EACL 2021)
+- **ECRTM** (ICML 2023)
+- **ETM** (TACL 2020)
+- **CombinedTM** (ACL 2021)
+- **GINopic** (NAACL 2024)
