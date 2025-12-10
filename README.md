@@ -27,3 +27,4 @@ This repository contains the implementation of Domain-Adapted Neural Topic Model
 - **ETM** (TACL 2020)
 - **CombinedTM** (ACL 2021)
 - **GINopic** (NAACL 2024)
+- **PVTM** (EMNLP 2024)
