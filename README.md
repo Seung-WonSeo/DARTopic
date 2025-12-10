@@ -28,3 +28,5 @@ This repository contains the implementation of Domain-Adapted Neural Topic Model
 - **CombinedTM** (ACL 2021)
 - **GINopic** (NAACL 2024)
 - **PVTM** (EMNLP 2024)
+- **Meta-CETM** (Neurips 2023)
+- **DALTA** (ACL 2025)
