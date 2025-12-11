@@ -1,8 +1,8 @@
-# Domain-Adapted Neural Topic Modeling via Contextual Graph Contrastive Learning
+# Domain-Agnostic Neural Topic Modeling via Contextual Graph Contrastive Learning
 
 ## Overview
 
-This repository contains the implementation of Domain-Adapted Neural Topic Modeling via Contextual Graph Contrastive Learning (AdapNTM).
+This repository contains the implementation of Domain-Agnostic Neural Topic Modeling via Contextual Graph Contrastive Learning.
 
 ## Datasets
 
