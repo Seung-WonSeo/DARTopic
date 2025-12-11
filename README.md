@@ -17,7 +17,8 @@ This repository contains the implementation of Domain-Agnostic Neural Topic Mode
 - **NPMI-IN** (Normalized Pointwise Mutual Information - In-domain)
 - **CV-IN** (Coherence Value - In-domain)
 - **TU** (Topic Uniqueness)
-- **LLM-Driven Evaluation**
+- **[LLM-Driven Evaluation](https://github.com/dominiksinsaarland/evaluating-topic-model-output)**
+
 
 ## Baselines
 
