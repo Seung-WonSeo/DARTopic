@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains the implementation of DARTopic framework and extensive experiments.
+This repository contains the implementation of **DARTopic** framework and extensive experiments.
 
 ## Datasets
 
